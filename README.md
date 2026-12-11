@@ -5,14 +5,13 @@
 
 # 👋🏽 Hi, I'm Klecianny
 
-**Full Stack Software Engineer** | React · TypeScript · Python · Node.js
+I'm a Software Engineer with **4+ years of experience** building full-stack applications and improving production systems.
 
-I'm a Software Engineer with 4+ years of experience building full-stack web applications, delivering production features, and improving software reliability and performance.
+I work across frontend and backend development, with a strong focus on **Data Integrity, Software Reliability, Performance Optimization, Automated Testing, and API Development**.
 
-I work across frontend and backend development, with a strong focus on **clean code, automated testing, API integrations, database optimization, and AI-assisted development**.
+At Quorum, I work on the **People Dev team**, combining software engineering, data engineering, and platform reliability to improve data quality and maintain reliable systems in production.
 
-I also value technical communication, knowledge sharing, and collaborative problem-solving as essential parts of building maintainable software.
-
+I work in an **AI-first engineering environment using Claude Code and AI-DLC**, combining AI-assisted development with technical planning, automated testing, code reviews, and human validation.
 
 🌎 Based in Brazil (UTC-3)
 
@@ -20,11 +19,19 @@ I also value technical communication, knowledge sharing, and collaborative probl
 
 ## 🚀 Engineering Impact
 
-- **Software Reliability:** Eliminated 50,000 false Sentry alerts by improving state synchronization and error handling across services.
-- **Performance Optimization:** Reduced critical-operation latency by 30% and database query times by 25% through SQL optimization and Redis caching.
-- **Full-Stack Development:** Delivered 15+ features using React and .NET, accelerating UI delivery by 20%.
-- **Automated Testing:** Increased test coverage from 0% to 50% in a legacy React/PHP application.
-- **AI-Assisted Development:** Reduced development time by 25% through AI-assisted workflows and engineering automation.
+### Quorum — Software Engineering, Data & Reliability
+
+- **Data Automation:** Built transaction-safe cleanup workflows using Python, Django, and SQL, covering ~16,400 officials with safeguards against unintended data deletion.
+- **Data Quality:** Eliminated 4,078 false positives in automated data checks, improving monitoring accuracy.
+- **Data Freshness:** Reduced image data update delays from 6 days to 1 day, increasing daily processing by approximately 266 people.
+- **Application Security:** Remediated an XSS vulnerability by implementing secure URL validation across Django REST Framework and React/TypeScript.
+
+### Previous Experience
+
+- **Performance Optimization · Eduzz:** Reduced critical-operation latency by 30% and database query times by 25% through SQL optimization and Redis caching.
+- **Full-Stack Development · Eduzz:** Delivered 15+ features using React and .NET, accelerating UI delivery by 20%.
+- **Automated Testing · Br24:** Increased test coverage from 0% to 50% in a legacy React/PHP application.
+- **AI-Assisted Development · Eduzz:** Reduced development time by 25% through AI-assisted workflows and engineering automation.
 
 <br>
 <br>
@@ -48,17 +55,20 @@ I also value technical communication, knowledge sharing, and collaborative probl
 
 ### Backend & APIs
 
-![Node.js](https://img.shields.io/badge/-Node.js-000?&logo=Node.js)
 ![Django](https://img.shields.io/badge/-Django-000?&logo=Django)
+![Django REST Framework](https://img.shields.io/badge/-Django%20REST%20Framework-000?&logo=django)
+![Node.js](https://img.shields.io/badge/-Node.js-000?&logo=Node.js)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-000?&logo=FastAPI)
 ![.NET](https://img.shields.io/badge/-.NET-000?&logo=dotnet)
 
-**API Development:** REST APIs · OpenAPI · Systems Integration
+**API Development:** REST APIs · OpenAPI · API Integrations · System Integration
 
 ### Databases & Caching
 
 ![SQL Server](https://img.shields.io/badge/-SQL%20Server-000?&logo=microsoftsqlserver)
 ![Redis](https://img.shields.io/badge/-Redis-000?&logo=Redis)
+
+**Focus:** SQL Optimization · Database Performance · Data Integrity · Data Quality
 
 ### Cloud, DevOps & Observability
 
@@ -68,36 +78,20 @@ I also value technical communication, knowledge sharing, and collaborative probl
 ![Sentry](https://img.shields.io/badge/-Sentry-000?&logo=Sentry)
 ![Datadog](https://img.shields.io/badge/-Datadog-000?&logo=Datadog)
 
-**Practices:** CI/CD · Monitoring · Software Observability
+**Practices:** CI/CD · Monitoring · Software Observability · Error Handling · Software Reliability
+
+### Testing & Quality
+
+![pytest](https://img.shields.io/badge/-pytest-000?&logo=pytest)
+![Jest](https://img.shields.io/badge/-Jest-000?&logo=Jest)
+
+**Practices:** Automated Testing · Test Coverage · Code Review · Code Quality · Technical Documentation · ADRs
 
 ### AI-Assisted Development
 
 ![Claude Code](https://img.shields.io/badge/-Claude%20Code-000?&logo=claude)
 
-**Focus:** AI Pair Programming · AI-Assisted Programming · Developer Productivity · Workflow Automation
-
-
-## ⚙️ Engineering Expertise
-
-`Full-Stack Development` · `Frontend Development` · `Backend Development` · `Software Engineering` · `REST APIs` · `Code Review` · `Automated Testing` · `Code Quality` · `Performance Optimization` · `Software Reliability` · `Data Integrity` · `Database Optimization` · `Error Handling` · `Technical Documentation` · `Requirements Analysis` · `Technical Communication` · `RBAC`
-
-
-## ✍️ Technical Writing
-
-Beyond coding, I write about software engineering, technical and business refinement, legacy code, agile practices, and communication in engineering teams.
-
-- **14articles**.
-- **17K+ lifetime article views** on DEV Community.
-- **2x DEV Community Top 7** recognition.
-
-📚 [Read my articles on DEV Community](https://dev.to/kecbm)
-
-<br>
-<br>
-
-## 👩🏽‍💻 Professional
-
-I am currently a Full Stack Software Engineer at Quorum
+**Practices:** AI-First Development · AI-DLC · AI Pair Programming · AI-Assisted Programming · Human-in-the-Loop Review · Workflow Automation
 
 <br>
 <br>
@@ -116,6 +110,37 @@ With Vocab Master, you don't lose your rhythm: capture, translate, and study new
 
 <br>
 <br>
+
+## ⚙️ Engineering Expertise
+
+**Software Engineering:** `Full-Stack Development` · `Frontend Development` · `Backend Development` · `REST APIs` · `API Development` · `System Integration`
+
+**Data & Reliability:** `Data Integrity` · `Data Quality` · `Data Processing` · `Data Automation` · `Software Reliability` · `Production Debugging`
+
+**Performance & Security:** `Performance Optimization` · `Database Optimization` · `Error Handling` · `Application Security` · `RBAC`
+
+**Quality & Delivery:** `Automated Testing` · `Test Coverage` · `Code Review` · `Code Quality` · `Technical Documentation`
+
+**AI & Automation:** `AI-Assisted Development` · `Claude Code` · `Workflow Automation` · `Developer Productivity`
+
+<br>
+
+## ✍️ Technical Writing
+
+Beyond coding, I write about software engineering, technical and business refinement, legacy code, agile practices, and communication in engineering teams.
+
+- **14articles**.
+- **17K+ lifetime article views** on DEV Community.
+- **2x DEV Community Top 7** recognition.
+
+📚 [Read my articles on DEV Community](https://dev.to/kecbm)
+
+<br>
+<br>
+
+## 👩🏽‍💻 Professional
+
+I am currently a Full Stack Software Engineer at Quorum
 
 ## 🗂️ Open Source Contributions
 
