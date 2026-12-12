@@ -16,24 +16,6 @@ I work in an **AI-first engineering environment using Claude Code and AI-DLC**, 
 🌎 Based in Brazil (UTC-3)
 
 <br>
-
-## 🚀 Engineering Impact
-
-### Quorum — Software Engineering, Data & Reliability
-
-- **Data Automation:** Built transaction-safe cleanup workflows using Python, Django, and SQL, covering ~16,400 officials with safeguards against unintended data deletion.
-- **Data Quality:** Eliminated 4,078 false positives in automated data checks, improving monitoring accuracy.
-- **Data Freshness:** Reduced image data update delays from 6 days to 1 day, increasing daily processing by approximately 266 people.
-- **Application Security:** Remediated an XSS vulnerability by implementing secure URL validation across Django REST Framework and React/TypeScript.
-
-### Previous Experience
-
-- **Performance Optimization · Eduzz:** Reduced critical-operation latency by 30% and database query times by 25% through SQL optimization and Redis caching.
-- **Full-Stack Development · Eduzz:** Delivered 15+ features using React and .NET, accelerating UI delivery by 20%.
-- **Automated Testing · Br24:** Increased test coverage from 0% to 50% in a legacy React/PHP application.
-- **AI-Assisted Development · Eduzz:** Reduced development time by 25% through AI-assisted workflows and engineering automation.
-
-<br>
 <br>
 
 ## 🛠️ Tech Stack
@@ -109,20 +91,6 @@ With Vocab Master, you don't lose your rhythm: capture, translate, and study new
 [👉 Access the project](https://mastervocab.vercel.app/)
 
 <br>
-<br>
-
-## ⚙️ Engineering Expertise
-
-**Software Engineering:** `Full-Stack Development` · `Frontend Development` · `Backend Development` · `REST APIs` · `API Development` · `System Integration`
-
-**Data & Reliability:** `Data Integrity` · `Data Quality` · `Data Processing` · `Data Automation` · `Software Reliability` · `Production Debugging`
-
-**Performance & Security:** `Performance Optimization` · `Database Optimization` · `Error Handling` · `Application Security` · `RBAC`
-
-**Quality & Delivery:** `Automated Testing` · `Test Coverage` · `Code Review` · `Code Quality` · `Technical Documentation`
-
-**AI & Automation:** `AI-Assisted Development` · `Claude Code` · `Workflow Automation` · `Developer Productivity`
-
 <br>
 
 ## ✍️ Technical Writing
